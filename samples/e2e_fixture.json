@@ -1,0 +1,36 @@
+{
+  "network": "studionet",
+  "chain_id": 61999,
+  "contract": "0x9F1741eE36C4E3cCE934A076E0e5C39703C3637F",
+  "posting_id": "jpccr-huntsville-6108-e2e",
+  "employer": "City of Huntsville",
+  "employer_domain": "governmentjobs.com",
+  "requisition_id": "6108",
+  "expected_field_mask": 31,
+  "classification_code": "9040",
+  "classification_code_sha256": "7fdc10869c66195e1fc846ef77477bd906490960997f6e2ad873feb1383e5af9",
+  "posting_url": "https://www.governmentjobs.com/careers/huntsville/jobs/newprint/5346875",
+  "posting_canonical_visible_sha256": "40e46895af6d898a17e42c9c25b98bc6e55fdee6000320e217a309e9d6bc3784",
+  "schedule_url": "https://www.governmentjobs.com/careers/huntsville/classspecs/newprint/78018",
+  "schedule_canonical_visible_sha256": "1b2db1c4ba2f5ec576356db0f453b3fde8b985cca35215a165149eb954f70de6",
+  "expected_assessment": {
+    "lifecycle": "ASSESSED",
+    "revision": 1,
+    "matched_mask": 9,
+    "mismatch_mask": 16,
+    "missing_mask": 6,
+    "pay_min": 5861440,
+    "pay_max": 8087040,
+    "pay_basis": "ANNUAL",
+    "result": "MISMATCH"
+  },
+  "expected_counterexample": {
+    "requisition_id": "9999",
+    "lifecycle": "ASSESSED",
+    "revision": 1,
+    "matched_mask": 0,
+    "mismatch_mask": 0,
+    "missing_mask": 31,
+    "result": "INSUFFICIENT_PUBLIC_EVIDENCE"
+  }
+}
